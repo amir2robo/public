@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "servers": [
+    {
+      "id": "ir-site-1",
+      "name": "Iran - Soft98.ir",
+      "url": "https://dl2.soft98.ir/soft/n/NET.Framework.4.x86-x64.rar",
+      "file_size_mb": 100
+    },
+    {
+      "id": "ir-site-2",
+      "name": "Iran - Downloadha.com",
+      "url": "https://www.downloadha.com/software/windows-seven-ultimate-2019/#:~:text=US%20July%202022-,%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D9%BE%D8%A7%D8%B1%D8%AA%201%20%D8%A8%D8%A7%20%D9%84%DB%8C%D9%86%DA%A9%20%D9%85%D8%B3%D8%AA%D9%82%DB%8C%D9%85,-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D9%BE%D8%A7%D8%B1%D8%AA%202",
+      "file_size_mb": 100
+    }
+  ]
+}
