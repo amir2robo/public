@@ -8,10 +8,46 @@
       "file_size_mb": 100
     },
     {
-      "id": "ir-site-2",
-      "name": "Iran - Downloadha.com",
-      "url": "https://www.downloadha.com/software/windows-seven-ultimate-2019/#:~:text=US%20July%202022-,%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D9%BE%D8%A7%D8%B1%D8%AA%201%20%D8%A8%D8%A7%20%D9%84%DB%8C%D9%86%DA%A9%20%D9%85%D8%B3%D8%AA%D9%82%DB%8C%D9%85,-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D9%BE%D8%A7%D8%B1%D8%AA%202",
+      "id": "cloudflare-anycast",
+      "name": "Cloudflare (Anycast - Global)",
+      "url": "https://speed.cloudflare.com/__down?bytes=50000000",
+      "file_size_mb": 50
+    },
+    {
+      "id": "data102-us",
+      "name": "Data102 (USA)",
+      "url": "https://speed.data102.com/100mb.bin",
       "file_size_mb": 100
+    },
+    {
+      "id": "truefilesize-cdn",
+      "name": "TrueFileSize (CDN)",
+      "url": "https://cdn.truefilesize.com/test/test-100mb.bin",
+      "file_size_mb": 100
+    },
+    {
+      "id": "cachefly-global",
+      "name": "CacheFly (Global CDN)",
+      "url": "https://cachefly.cachefly.net/100mb.test",
+      "file_size_mb": 100
+    },
+    {
+      "id": "hetzner-de",
+      "name": "Hetzner (Germany - Falkenstein)",
+      "url": "https://speed.hetzner.de/100MB.bin",
+      "file_size_mb": 100
+    },
+    {
+      "id": "iran-tci",
+      "name": "Iran - TCI (Test)",
+      "url": "https://SpeedTest.tci.ir/ (نیاز به بررسی endpoint دانلود مستقیم)",
+      "file_size_mb": 0
+    },
+    {
+      "id": "iran-mobinhost-mirror",
+      "name": "Iran - MobinHost Mirror",
+      "url": "http://mirror.mobinhost.com/ (نیاز به بررسی فایل حجیم و CORS)",
+      "file_size_mb": 0
     }
   ]
 }
